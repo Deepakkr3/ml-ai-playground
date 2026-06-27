@@ -1,0 +1,47 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+
+.conda/
+venv_python
+env/
+venv/
+.venv/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# IDEs
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Environment variables
+
+.env
+
+# Model files (optional - if large)
+
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Data (optional - if large)
+
+data/
